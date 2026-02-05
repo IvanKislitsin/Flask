@@ -1,0 +1,80 @@
+# Program vas vodi skozi pretvorbo podatkovnih enot med biti in večjimi enotami
+
+# Izpis naslova programa za uporabnika
+print("Pretvorba podatkovnih enot")
+print("--------------------------------------------------")
+
+# Tukaj vam program razloži, čemu je namenjen in kako deluje
+print("Ta program je namenjen uporabnikom, ki želijo pretvarjati količine podatkov.")
+print("Program omogoča pretvorbo med biti, kilobiti, megabiti, gigabiti in terabiti.")
+print("Uporablja se v informatiki, telekomunikacijah in pri učenju osnov podatkovnih enot.")
+print("Kratice pomenijo:")
+print("b = bit, kb = kilobit, Mb = megabit, Gb = gigabit, Tb = terabit")
+print("Pretvorbe temeljijo na dejstvu, da je 1 kilobit enak 1000 bitom.")
+print("--------------------------------------------------")
+
+ponovi = "da"
+
+# Zanka vam omogoča, da program uporabite večkrat zapored
+while ponovi == "da":
+
+# Tukaj izberete vhodno enoto, iz katere boste pretvarjali
+print("Izberite vhodno enoto:")
+print("1 - bit")
+print("2 - kilobit")
+print("3 - megabit")
+print("4 - gigabit")
+print("5 - terabit")
+vhodnaenota = input("Vpišite številko vhodne enote: ")
+
+# Tukaj izberete izhodno enoto, v katero boste pretvarjali
+print("Izberite izhodno enoto:")
+print("1 - bit")
+print("2 - kilobit")
+print("3 - megabit")
+print("4 - gigabit")
+print("5 - terabit")
+izhodnaenota = input("Vpišite številko izhodne enote: ")
+
+# Tukaj vnesete količino podatkov, ki jo želite pretvoriti
+vrednost = input("Vpišite količino podatkov, ki jo želite pretvoriti: ")
+vrednost = float(vrednost)
+
+# V tem delu se vaša vhodna vrednost pretvori v bite
+if vhodnaenota == "1":
+bitivrednost = vrednost
+elif vhodnaenota == "2":
+bitivrednost = vrednost * 1000
+elif vhodnaenota == "3":
+bitivrednost = vrednost * 1000000
+elif vhodnaenota == "4":
+bitivrednost = vrednost * 1000000000
+elif vhodnaenota == "5":
+bitivrednost = vrednost * 1000000000000
+
+# Tukaj se vrednost v bitih pretvori v izbrano izhodno enoto
+if izhodnaenota == "1":
+rezultat = bitivrednost
+enota = "bitov"
+elif izhodnaenota == "2":
+rezultat = bitivrednost / 1000
+enota = "kilobitov"
+elif izhodnaenota == "3":
+rezultat = bitivrednost / 1000000
+enota = "megabitov"
+elif izhodnaenota == "4":
+rezultat = bitivrednost / 1000000000
+enota = "gigabitov"
+elif izhodnaenota == "5":
+rezultat = bitivrednost / 1000000000000
+enota = "terabitov"
+
+# Končni izpis vam poda rezultat v celotnem stavku
+print("--------------------------------------------------")
+print("Vnesli ste vrednost", vrednost, "in jo pretvorili v", rezultat, enota + ".")
+print("--------------------------------------------------")
+
+# Tukaj vas program vpraša, ali želite nadaljevati z novo pretvorbo
+ponovi = input("Ali želite opraviti novo pretvorbo? (da/ne): ")
+
+print("Hvala za uporabo programa za pretvorbo podatkovnih enot.")
